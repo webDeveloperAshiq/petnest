@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<!-- Page Title -->
+    <title>Petnest</title>
+	<!-- Favicon Icon -->
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+    <!-- Google Fonts Css-->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rum+Raisin&amp;family=Stack+Sans+Headline:wght@200..700&amp;display=swap" rel="stylesheet">
+	<!-- Bootstrap Css -->
+	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- SlickNav Css -->
+	<link href="css/slicknav.min.css" rel="stylesheet">
+	<!-- Swiper Css -->
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<!-- Font Awesome Icon Css-->
+	<link href="css/all.min.css" rel="stylesheet" media="screen">
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+	<!-- Animated Css -->
+	<link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<!-- Mouse Cursor Css File -->
+	<link rel="stylesheet" href="css/mousecursor.css">
+	<!-- Main Custom Css -->
+	<link href="css/custom.css" rel="stylesheet" media="screen">
+</head>
+<body>
+
+    <!-- Preloader Start -->
+	<div class="preloader">
+		<div class="loading-container">
+			<div class="loading"></div>
+			<div id="loading-icon"><img src="images/loader.svg" alt=""></div>
+		</div>
+	</div>
+	<!-- Preloader End -->
+
+    <!-- Header Start -->
+	<header class="main-header">
+		<div class="header-sticky">
+			<nav class="navbar navbar-expand-lg">
+				<div class="header-action-box">
+                    <!-- Logo Start -->
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/logo.svg" alt="Logo">
+                    </a>
+                    <!-- Logo End -->
+                    
+                    <!-- Header Search Form Box Start -->
+                    <div class="header-search-form-box">
+                        <!-- Header Search Form Start -->
+                        <form class="header-search-form" id="headerForm" action="#" method="POST">
+                            <div class="form-group">
+                                <input type="text" name="product" class="form-control" placeholder="Search By Products..." required>
+                                <button type="submit" class="header-search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                            </div>
+                        </form>
+                        <!-- Header Search Form End -->
+                    </div>
+                    <!-- Header Search Form Box End -->
+                    
+                    <!-- Header Action Details Start -->
+                    <div class="header-action-details mobile-hide">
+                        <ul>
+                            <li><a href="account-dashboard.html"><img src="images/icon-user-primary.svg" alt="">Account</a></li>
+                            <li><a href="account-wishlist.html"><img src="images/icon-wishlist-primary.svg" alt="">Wishlist</a></li>
+                            <li><a href="cart.html"><img src="images/icon-cart-primary.svg" alt="">Cart</a></li>
+                        </ul>
+                    </div>
+                    <!-- Header Action Details End -->
+                </div>
+
+                <!-- Main Menu Start -->
+                <div class="main-menu">
+                    <div class="collapse navbar-collapse">
+                        <div class="nav-menu-wrapper">
+                            <ul class="navbar-nav mr-auto" id="menu">
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>                                
+                                <li class="nav-item mega-menu submenu position-static">
+                                    <a class="nav-link" href="products.html">Shop</a>
+                                    <!-- Dropdown Menu Start -->
+                                    <ul class="dropdown-menu">
+                                        <!-- Mega Menu Box Start -->
+                                        <li class="mega-menu-box">
+                                            <div class="mega-menu-links-box">
+                                                <!-- Mega Menu Link Start -->
+                                                <div class="mega-menu-link">
+                                                    <h2>Categories</h2>
+                                                    <ul>
+                                                        <li><a href="products.html">Dog Essentials</a></li>
+                                                        <li><a href="products.html">Cat Care Products</a></li>
+                                                        <li><a href="products.html">Bird Supplies</a></li>
+                                                        <li><a href="products.html">Fish & Aquarium</a></li>
+                                                        <li><a href="products.html">Rabbit Accessories</a></li>
+                                                        <li><a href="products.html">Small Pet Needs</a></li>
+                                                    </ul>
+                                                </div>
+                                                <!-- Mega Menu Link End -->
+    
+                                                <!-- Mega Menu Link Start -->
+                                                <div class="mega-menu-link">
+                                                    <h2>Shop Features</h2>
+                                                    <ul>
+                                                        <li><a href="products.html">Best Sellers</a></li>
+                                                        <li><a href="products.html">New Arrivals</a></li>
+                                                        <li><a href="products.html">Featured Products</a></li>
+                                                        <li><a href="products.html">Special Offers</a></li>
+                                                        <li><a href="products.html">Pet Care Tips</a></li>
+                                                        <li><a href="products.html">Customer Favorites</a></li>
+                                                    </ul>
+                                                </div>
+                                                <!-- Mega Menu Link End -->
+                                            </div>
+
+                                            <!-- Mega Menu Items List Start -->
+                                            <div class="mega-menu-items-list">
+                                                <!-- Mega Menu Item Start -->
+                                                <div class="mega-menu-item">
+                                                    <!-- Mega Menu Item Image Start -->
+                                                    <div class="mega-menu-item-image">
+                                                        <a href="products.html" data-cursor-text="View">
+                                                            <figure class="image-anime">
+                                                                <img src="images/mega-menu-item-image-1.jpg" alt="">
+                                                            </figure>
+                                                        </a>
+                                                    </div>
+                                                    <!-- Mega Menu Item Image End -->
+
+                                                    <!-- Mega Menu Item Content Start -->
+                                                    <div class="mega-menu-item-content">
+                                                        <h2><a href="products.html">Healthy Nutrition</a></h2>
+                                                        <p>Premium meals for stronger and happier pets.</p>
+                                                    </div>
+                                                    <!-- Mega Menu Item Content End -->
+                                                </div>
+                                                <!-- Mega Menu Item End -->
+
+                                                <!-- Mega Menu Item Start -->
+                                                <div class="mega-menu-item">
+                                                    <!-- Mega Menu Item Image Start -->
+                                                    <div class="mega-menu-item-image">
+                                                        <a href="products.html" data-cursor-text="View">
+                                                            <figure class="image-anime">
+                                                                <img src="images/mega-menu-item-image-2.jpg" alt="">
+                                                            </figure>
+                                                        </a>
+                                                    </div>
+                                                    <!-- Mega Menu Item Image End -->
+
+                                                    <!-- Mega Menu Item Content Start -->
+                                                    <div class="mega-menu-item-content">
+                                                        <h2><a href="products.html">Fun Playtime</a></h2>
+                                                        <p>Interactive toys that keep pets active and entertained.</p>
+                                                    </div>
+                                                    <!-- Mega Menu Item Content End -->
+                                                </div>
+                                                <!-- Mega Menu Item End -->
+
+                                                <!-- Mega Menu Item Start -->
+                                                <div class="mega-menu-item big-offer-box">
+                                                    <!-- Mega Menu Item Image Start -->
+                                                    <div class="mega-menu-item-image">
+                                                        <figure>
+                                                            <img src="images/mega-menu-item-image-3.jpg" alt="">
+                                                        </figure>
+                                                    </div>
+                                                    <!-- Mega Menu Item Image End -->
+
+                                                    <!-- Mega Menu Item Content Start -->
+                                                    <div class="mega-menu-item-content">
+                                                        <span>-special offer-</span>
+                                                        <h2>Big Sale</h2>
+                                                        <h3>50% Off</h3>
+                                                    </div>
+                                                    <!-- Mega Menu Item Content End -->
+                                                </div>
+                                                <!-- Mega Menu Item End -->
+                                            </div>
+                                            <!-- Mega Menu Items List End -->
+                                        </li>
+                                        <!-- Mega Menu Box End -->
+                                    </ul>
+                                    <!-- Dropdown Menu End -->
+                                </li>
+                                <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                                <li class="nav-item submenu"><a class="nav-link" href="#">My Account</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="login.html">Login / Register</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="forgot-password.html">Forgot Password</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="account-dashboard.html">My Account</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="account-order.html">My Order</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="account-download.html">My Download</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Pages</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="account-wishlist.html">Wishlist</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="order-received.html">Order Received</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="404.html">404</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                                <li>
+                                    <span class="header-action-details desktop-hide">
+                                        <a href="account-dashboard.html">Account</a>
+                                        <a href="account-wishlist.html">Wishlist</a>
+                                        <a href="cart.html">Cart</a>
+                                    </span>
+                                </li>
+                            </ul>
+                       </div>
+                        <!-- Header Contact Info Start -->
+                        <div class="header-contact-info">
+                            <ul>
+                                <li><img src="images/icon-phone-white.svg" alt=""> <a href="tel:123456789">+91 - 123 456 789</a></li>
+                                <li><img src="images/icon-mail-white.svg" alt=""> <a href="mailto:support@domain.com">support@domain.com</a></li>
+                            </ul>
+                        </div>
+                        <!-- Header Contact Info End -->
+                    </div>                
+                    <div class="navbar-toggle"></div>
+                </div>
+                <!-- Main Menu End -->
+			</nav>
+			<div class="responsive-menu"></div>
+		</div>
+	</header>
+	<!-- Header End -->
+
+    <!-- Page Product Single Start -->
+    <div class="page-product-single">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Page Product Single Content Start -->
+                    <div class="page-product-single-content">
+                        <!-- Product Single Breadcrumb List Start -->
+                        <div class="product-single-breadcrumb-list">
+                            <nav class="wow fadeInUp">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                                    <li class="breadcrumb-item"><a href="products.html">Products</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">Puppy Care Food</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <!-- Product Single Breadcrumb List End -->
+
+                        <!-- Product Single Info Box Start -->
+                        <div class="product-single-info-box">
+                            <!-- Product Single Image Box Start -->
+                            <div class="product-single-image-box wow fadeInUp">
+                                <!-- Product Single Image Slider Start -->
+                                <div class="swiper product-single-image-slider">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <figure>
+                                                <img src="images/product-image-1.jpg" alt="">
+                                            </figure>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <figure>
+                                                <img src="images/product-thumbnail-image-1.jpg" alt="">
+                                            </figure>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <figure>
+                                                <img src="images/product-thumbnail-image-2.jpg" alt="">
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Product Single Image Slider End -->
+                                
+                                <!-- Product Single Image Item Start -->
+                                <div class="swiper product-single-image-item">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <figure class="imgae-anime">
+                                                <img src="images/product-image-1.jpg" alt="">
+                                            </figure>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <figure class="imgae-anime">
+                                                <img src="images/product-thumbnail-image-1.jpg" alt="">
+                                            </figure>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <figure class="imgae-anime">
+                                                <img src="images/product-thumbnail-image-2.jpg" alt="">
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Product Single Image Item End -->
+                            </div>
+                            <!-- Product Single Image Box End -->
+
+                            <!-- Product Single Info Content Start -->
+                            <div class="product-single-info-content">
+                                <!-- Product Single title Start -->
+                                <div class="product-single-title wow fadeInUp">
+                                    <h1>Puppy Care Food</h1>
+                                    <span>PawFresh Nutrition</span>
+                                </div>
+                                <!-- Product Single title End -->
+
+                                <!-- Product Single Description Start -->
+                                <div class="product-single-description wow fadeInUp" data-wow-delay="0.2s">
+                                    <p>The Premium Puppy Growth Formula is specially crafted to support healthy growth, strong bones, and overall wellness in growing puppies.</p>
+                                </div>
+                                <!-- Product Single Description End -->
+
+                                <!-- Product Single Price Start -->
+                                <div class="product-single-price wow fadeInUp" data-wow-delay="0.4s">
+                                    <h2>$15.00 <span>$25.00</span></h2>
+                                </div>
+                                <!-- Product Single Price End -->
+                                
+                                <!-- Product Single Item Weight Start -->
+                                <div class="product-single-item-weight wow fadeInUp" data-wow-delay="0.6s">
+                                    <h3>Weight</h3>
+                                    <ul>
+                                        <li><input type="radio" id="250g" name="weight" value="250g" checked><label for="250g">250g</label></li>
+                                        <li><input type="radio" id="500g" name="weight" value="500g"><label for="500g">500g</label></li>
+                                        <li><input type="radio" id="1kg" name="weight" value="1kg"><label for="1kg">1kg</label></li>
+                                        <li><input type="radio" id="2kg" name="weight" value="2kg"><label for="2kg">2kg</label></li>
+                                        <li><input type="radio" id="3kg" name="weight" value="3kg"><label for="3kg">3kg</label></li>
+                                    </ul>
+                                </div>
+                                <!-- Product Single Item Weight End -->
+
+                                <!-- Product Single Content Body Start -->
+                                <div class="product-single-content-body wow fadeInUp" data-wow-delay="0.8s">
+                                    <div class="qty-box">
+                                        <button class="qty-btn minus"><span>-</span></button>
+                                        <input type="text" class="qty-input" value="01" readonly>
+                                        <button class="qty-btn plus"><span>+</span></button>
+                                    </div>
+                                    <div class="product-single-content-btn">
+                                        <a href="cart.html" class="btn-default"><span>ADD TO CART</span></a>
+                                    </div>
+                                    <div class="product-single-action">
+                                        <ul>
+                                            <li><a href="#"><img src="images/icon-wishlist-primary.svg" alt=""></a></li>
+                                            <li><a href="#"><img src="images/icon-compare-primary.svg" alt=""></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Product Single Content Body End -->
+
+                                <!-- Product Single Content Footer Start -->
+                                <div class="product-single-content-footer wow fadeInUp" data-wow-delay="1s">
+                                    <!-- Product Single Details List Start -->
+                                    <div class="product-single-details-list">
+                                        <ul>
+                                            <li><span>SKU:</span> Chicken & Rice</li>
+                                            <li><span>Age Group:</span> Puppy (2-12 Months)</li>
+                                        </ul>
+                                    </div>
+                                    <!-- Product Single Details List End -->
+                                    
+                                    <!-- Product Single Payment Method Start -->
+                                    <div class="product-single-payment-method">
+                                        <h3>Accepted Payment Mathod</h3>
+                                        <ul>
+                                            <li><a href="#"><img src="images/icon-payment-options-1.svg" alt=""></a></li>
+                                            <li><a href="#"><img src="images/icon-payment-options-2.svg" alt=""></a></li>
+                                            <li><a href="#"><img src="images/icon-payment-options-3.svg" alt=""></a></li>
+                                            <li><a href="#"><img src="images/icon-payment-options-4.svg" alt=""></a></li>
+                                            <li><a href="#"><img src="images/icon-payment-options-5.svg" alt=""></a></li>
+                                            <li><a href="#"><img src="images/icon-payment-options-6.svg" alt=""></a></li>
+                                        </ul>
+                                    </div>
+                                    <!-- Product Single Payment Method End -->
+                                </div>
+                                <!-- Product Single Content Footer End -->
+                            </div>
+                            <!-- Product Single Info Content End -->
+                        </div>
+                        <!-- Product Single Info Box End -->
+
+                        <!-- Product Single Info Start -->
+                        <div class="product-single-review-box wow fadeInUp" data-wow-delay="0.2s">
+                            <!-- Product Single Box Start -->
+                            <div class="product-single-review-tab tab-content" id="missionvision">
+                                <!-- Product Step Nav start -->
+                                <div class="product-step-nav">
+                                    <ul class="nav nav-tabs" id="mvTab" role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link active" id="first-tab" data-bs-toggle="tab" data-bs-target="#first" type="button" role="tab" aria-controls="first" aria-selected="true">Product Description</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="second-tab" data-bs-toggle="tab" data-bs-target="#second" type="button" role="tab" aria-controls="second" aria-selected="false">Additional Information</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="third-tab" data-bs-toggle="tab" data-bs-target="#third" type="button" role="tab" aria-controls="third" aria-selected="false">Reviews (50)</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- Product Step Nav End -->
+                                
+                                <!-- Product Tab Item Box Start -->
+                                <div class="product-tab-item-box tab-pane fade show active" id="first" role="tabpanel">
+                                    <div class="product-tab-item-content">
+                                        <p>Premium Puppy Care Food is specially formulated to meet the nutritional needs of growing puppies. Packed with real chicken, wholesome grains, Omega fatty acids, and essential nutrients, this complete and balanced diet helps support muscle development, brain function, digestive health, and immune system strength.</p>
+                                        <p>Made with carefully selected ingredients, this puppy food supports healthy digestion, promotes optimal growth, and helps maintain a shiny coat and healthy skin. The nutrient-rich formula is easy to digest, making it suitable for puppies with sensitive stomachs while ensuring maximum nutrient absorption. Whether your puppy is learning new commands, playing with family,</p>
+                                        <ul>
+                                            <li>Complete and balanced nutrition specially formulated for growing puppies.</li>
+                                            <li>High-quality chicken protein helps build strong muscles and supports healthy body development.</li>
+                                            <li>Contains Omega-3 and Omega-6 fatty acids to support brain function and cognitive development.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Product Tab Item End -->
+
+                                <!-- Product Tab Item Box Start -->
+                                <div class="product-tab-item-box tab-pane fade" id="second" role="tabpanel">
+                                    <div class="product-additional-content">
+                                        <!-- Product Additional Content Title Start -->
+                                        <div class="product-additional-content-title">
+                                            <h2>Additional Information</h2>
+                                        </div>
+                                        <!-- Product Additional Content Title End -->
+
+                                        <!-- Product Additional Info Table Start -->
+                                        <div class="product-additional-info-table">
+                                            <table>
+                                                <tr>
+                                                    <td><b>Category</b></td>
+                                                    <td>Pet Food</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><b>Purpose</b></td>
+                                                    <td>Supports healthy growth</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><b>Key Nutrients</b></td>
+                                                    <td>Protein, fats, vitamins</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><b>Food Type</b></td>
+                                                    <td>Dry kibble, wet food</td>
+                                                </tr>
+                                            </table>
+                                        </div>
+                                        <!-- Product Additional Info Table End -->
+                                    </div>                            
+                                </div>
+                                <!-- Product Tab Item Box End -->
+                                
+                                <!-- Product Tab Item Box Start -->
+                                <div class="product-tab-item-box tab-pane fade" id="third" role="tabpanel">
+                                    <div class="product-review-form-content">
+                                        <!-- Customer Review List Start -->
+                                        <div class="customer-review-list">
+                                            <!-- Customer Review Item Start -->
+                                            <div class="customer-review-item">
+                                                <div class="icon-box">
+                                                    <img src="images/author-1.jpg" alt="">
+                                                </div>
+                                                <div class="customer-review-item-body">
+                                                    <div class="customer-review-item-content">
+                                                        <p><span>Author</span> - Aug 12, 2025</p>
+                                                        <p>Great puppy food with balanced nutrition</p>
+                                                    </div>
+                                                    <div class="customer-review-item-rating">
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Customer Review Item End -->
+
+                                            <!-- Customer Review Item Start -->
+                                            <div class="customer-review-item">
+                                                <div class="icon-box">
+                                                    <img src="images/author-2.jpg" alt="">
+                                                </div>
+                                                <div class="customer-review-item-body">
+                                                    <div class="customer-review-item-content">
+                                                        <p>Author - Aug 15, 2025</p>
+                                                        <p>Quality ingredients and good packaging</p>
+                                                    </div>
+                                                    <div class="customer-review-item-rating">
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                        <i class="fa-solid fa-star"></i>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Customer Review Item End -->
+                                        </div>
+                                        <!-- Customer Review List End -->
+
+                                        <!-- Contact Form Start -->
+                                        <div class="review-form">
+                                            <div class="review-form-content">
+                                                <h3>Add a review</h3>
+                                                <p>Your email address will not be published. Required fields are marked Your rating</p>
+                                            </div>
+                                            <form id="reviewForm" action="#" method="POST" data-toggle="validator">
+                                                <div class="row">                                
+                                                    <div class="form-group col-md-12 mb-4">
+                                                        <input type="text" name="review" class="form-control" id="review" placeholder="Your review" required>
+                                                        <div class="help-block with-errors"></div>
+                                                    </div>
+
+                                                    <div class="form-group col-md-6 mb-4">
+                                                        <input type="text" name="name" class="form-control" id="name" placeholder="Full Name" required>
+                                                        <div class="help-block with-errors"></div>
+                                                    </div>
+
+                                                    <div class="form-group col-md-6 mb-4">
+                                                        <input type="email" name ="email" class="form-control" id="email" placeholder="Email" required>
+                                                        <div class="help-block with-errors"></div>
+                                                    </div>
+
+                                                    <div class="form-group review-form-note">
+                                                        <input type="checkbox" id="note" name="note">
+                                                        <label for="note" class="form-label">Save my name, email, and website in this browser for the next time I comment.</label>
+                                                    </div>
+
+                                                    <div class="col-md-12">
+                                                        <button type="submit" class="btn-default"><span>Submit Message</span></button>
+                                                        <div id="msgSubmit" class="h3 hidden mb-0"></div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                        <!-- Contact Form End -->
+                                    </div>                                    
+                                </div>
+                                <!-- Product Tab Item Box End -->
+                            </div>
+                            <!-- Product Single Box End -->
+                        </div> 
+                        <!-- Product Single Info End -->
+                    </div>
+                    <!-- Page Product Single Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Products Single End -->
+
+    <!-- Related Product Section Start -->
+    <div class="related-products">
+        <div class="container">
+            <div class="row section-row">
+                <div class="col-lg-12">
+                    <!-- Section Title Start -->
+                    <div class="section-title section-title-center">
+                        <span class="section-sub-title wow fadeInUp">Shop by Product</span>
+                        <h2 class="text-anime-style-3" data-cursor="-opaque">Best Products For Happy Pets</h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Product Item List Start -->
+                    <div class="product-item-list">
+                        <!-- Product Item Start -->
+                        <div class="product-item wow fadeInUp">
+                            <div class="product-item-header">
+                                <div class="product-item-image">
+                                    <a href="product-single.html">
+                                        <figure>
+                                            <img src="images/product-image-1.jpg" alt="">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="product-item-action">
+                                    <ul>
+                                        <li><a href="cart.html"><img src="images/icon-cart-primary.svg" alt=""></a></li>
+                                        <li><a href="#"><img src="images/icon-preview.svg" alt=""></a></li>
+                                        <li><a href="account-wishlist.html"><img src="images/icon-wishlist-primary.svg" alt=""></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-item-body">
+                                <div class="product-item-content">                                
+                                    <span class="product-item-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </span>
+                                    <h2 class="product-item-title"><a href="product-single.html">Puppy Care Food</a></h2>
+                                </div>
+                                <div class="product-item-price">
+                                    <h3>$15.00 <span>$25.00</span></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Item End -->
+
+                        <!-- Product Item Start -->
+                        <div class="product-item wow fadeInUp" data-wow-delay="0.2s">
+                            <div class="product-item-header">
+                                <div class="product-item-image">
+                                    <a href="product-single.html">
+                                        <figure>
+                                            <img src="images/product-image-2.jpg" alt="">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="product-item-action">
+                                    <ul>
+                                        <li><a href="cart.html"><img src="images/icon-cart-primary.svg" alt=""></a></li>
+                                        <li><a href="#"><img src="images/icon-preview.svg" alt=""></a></li>
+                                        <li><a href="account-wishlist.html"><img src="images/icon-wishlist-primary.svg" alt=""></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-item-body">
+                                <div class="product-item-content">                                
+                                    <span class="product-item-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </span>
+                                    <h2 class="product-item-title"><a href="product-single.html">Smart Feeding Bowl</a></h2>
+                                </div>
+                                <div class="product-item-price">
+                                    <h3>$18.00 <span>$20.00</span></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Item End -->
+
+                        <!-- Product Item Start -->
+                        <div class="product-item wow fadeInUp" data-wow-delay="0.4s">
+                            <div class="product-item-header">
+                                <div class="product-item-image">
+                                    <a href="product-single.html">
+                                        <figure>
+                                            <img src="images/product-image-3.jpg" alt="">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="product-item-action">
+                                    <ul>
+                                        <li><a href="cart.html"><img src="images/icon-cart-primary.svg" alt=""></a></li>
+                                        <li><a href="#"><img src="images/icon-preview.svg" alt=""></a></li>
+                                        <li><a href="account-wishlist.html"><img src="images/icon-wishlist-primary.svg" alt=""></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-item-body">
+                                <div class="product-item-content">                                
+                                    <span class="product-item-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </span>
+                                    <h2 class="product-item-title"><a href="product-single.html">Pet Care Shampoo</a></h2>
+                                </div>
+                                <div class="product-item-price">
+                                    <h3>$24.00 <span>$30.00</span></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Item End -->
+
+                        <!-- Product Item Start -->
+                        <div class="product-item wow fadeInUp" data-wow-delay="0.6s">
+                            <div class="product-item-header">
+                                <div class="product-item-image">
+                                    <a href="product-single.html">
+                                        <figure>
+                                            <img src="images/product-image-4.jpg" alt="">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="product-item-action">
+                                    <ul>
+                                        <li><a href="cart.html"><img src="images/icon-cart-primary.svg" alt=""></a></li>
+                                        <li><a href="#"><img src="images/icon-preview.svg" alt=""></a></li>
+                                        <li><a href="account-wishlist.html"><img src="images/icon-wishlist-primary.svg" alt=""></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-item-body">
+                                <div class="product-item-content">                                
+                                    <span class="product-item-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </span>
+                                    <h2 class="product-item-title"><a href="product-single.html">Soft Puppy Blanket</a></h2>
+                                </div>
+                                <div class="product-item-price">
+                                    <h3>$18.00 <span>$22.00</span></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Item End -->
+                    </div>
+                    <!-- Product Item List End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Related Product Section End -->
+
+    <!-- Main Footer Start -->
+    <footer class="main-footer dark-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Footer Header Start -->
+                    <div class="footer-header">
+                        <!-- About Footer Start -->
+                        <div class="about-footer">
+                            <!-- Footer Logo Start -->
+                            <div class="footer-logo">
+                                <img src="images/logo-white.svg" alt="">
+                            </div>
+                            <!-- Footer Logo End -->
+
+                            <!-- About Footer Content Start -->
+                            <div class="about-footer-content">
+                                <p>Your trusted destination for premium pet food, toys, grooming essentials, accessories,</p>
+                            </div>
+                            <!-- About Footer Content End -->
+                        </div>
+                        <!-- About Footer End -->
+
+                        <!-- Footer Newsletter Form Start -->
+                        <div class="footer-newsletter-box">
+                            <h2>Subscribe to our newsletter:</h2>
+                            <form id="newslettersForm" action="#" method="POST">
+                                <div class="form-group">
+                                    <input type="email" name="mail" class="form-control" id="mail" placeholder="Enter your e-mail" required>
+                                    <button type="submit" class="btn-default btn-highlighted"><span>subscribe</span></button>
+                                </div>
+                            </form>
+                        </div>
+                        <!-- Footer Newsletter Form End -->
+                    </div>
+                    <!-- Footer Header end -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Footer Links Box Start -->
+                    <div class="footer-links-box">
+                        <!-- Footer Links Start -->
+                        <div class="footer-links">
+                            <h2>Quick Links</h2>
+                            <ul>
+                                <li><a href="index-2.html">Home</a></li>
+                                <li><a href="products.html">Shop</a></li>
+                                <li><a href="products.html">Categories</a></li>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                            </ul>
+                        </div>
+                        <!-- Footer Links End -->
+
+                        <!-- Footer Links Start -->
+                        <div class="footer-links">
+                            <h2>Product Categories</h2>
+                            <ul>
+                                <li><a href="products.html">Dog Essentials</a></li>
+                                <li><a href="products.html">Cat Care Products</a></li>
+                                <li><a href="products.html">Bird Supplies</a></li>
+                                <li><a href="products.html">Aquarium Products</a></li>
+                                <li><a href="products.html">Small Pet Accessories</a></li>
+                            </ul>
+                        </div>
+                        <!-- Footer Links End -->
+
+                        <!-- Footer Links Start -->
+                        <div class="footer-links">
+                            <h2>Customer Support</h2>
+                            <ul>
+                                <li><a href="refund-return.html">Return Policy</a></li>
+                                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                                <li><a href="term-condition.html">Terms And Conditions</a></li>
+                                <li><a href="order-received.html">Order Tracking</a></li>
+                                <li><a href="delivery-policy.html">Shipping Information</a></li>
+                            </ul>
+                        </div>
+                        <!-- Footer Links End -->
+
+                        <!-- Footer Links Start -->
+                        <div class="footer-links footer-contact-box">
+                            <h2>Contact Information</h2>
+                            <!-- Footer Contact Item List Start -->
+                            <div class="footer-contact-items-list">                           
+                                <!-- Footer Contact Item Start -->
+                                <div class="footer-contact-item">
+                                    <div class="icon-box">
+                                        <img src="images/icon-phone-accent.svg" alt="">
+                                    </div>
+                                    <div class="footer-contact-item-content">
+                                        <p>Phone Number</p>
+                                        <h3><a href="tel:+123456789">+123 456 789</a></h3>
+                                    </div>
+                                </div>
+                                <!-- Footer Contact Item End -->
+
+                                <!-- Footer Contact Item Start -->
+                                <div class="footer-contact-item">
+                                    <div class="icon-box">
+                                        <img src="images/icon-mail-accent.svg" alt="">
+                                    </div>
+                                    <div class="footer-contact-item-content">
+                                        <p>Email Address</p>
+                                        <h3><a href="mailto:support@domainname.com">support@domainname.com</a></h3>
+                                    </div>
+                                </div>
+                                <!-- Footer Contact Item End -->
+                            </div>
+                            <!-- Footer Contact Item List End -->
+                        </div>
+                        <!-- Footer Links End -->
+                    </div>
+                    <!-- Footer Links Box End -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Copyright Start -->
+        <div class="footer-copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Footer Copyright Box Start -->
+                        <div class="footer-copyright-box">
+                            <!-- Footer Copyright Text Start -->
+                            <div class="footer-copyright-text">
+                                <p>Copyright © 2026 All Rights Reserved.</p>
+                            </div>
+                            <!-- Footer Copyright Text End -->
+
+                            <!-- Footer Payment Options Start -->
+                            <div class="footer-payment-options">
+                                <ul>
+                                    <li><a href="#"><img src="images/icon-payment-options-1.svg" alt=""></a></li>
+                                    <li><a href="#"><img src="images/icon-payment-options-2.svg" alt=""></a></li>
+                                    <li><a href="#"><img src="images/icon-payment-options-3.svg" alt=""></a></li>
+                                    <li><a href="#"><img src="images/icon-payment-options-4.svg" alt=""></a></li>
+                                    <li><a href="#"><img src="images/icon-payment-options-5.svg" alt=""></a></li>
+                                    <li><a href="#"><img src="images/icon-payment-options-6.svg" alt=""></a></li>
+                                </ul>
+                            </div>
+                            <!-- Footer Payment Options End -->
+                        </div>
+                        <!-- Footer Copyright Box End -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Copyright End -->
+    </footer>
+    <!-- Main Footer End -->
+
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.min.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+</body>
+</html>
